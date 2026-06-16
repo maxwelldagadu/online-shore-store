@@ -1,0 +1,55 @@
+@import 'tailwindcss';
+
+/* @layer base{
+  body{
+    font-family: 'Nunito Sans Variable', sans-serif;
+  }
+} */
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme{
+
+  --color-night: #0D1120;
+  --color-night-50: #171E2C;
+  --color-night-500: #0D1120;
+
+  --animate-shoeAnimate: shoeAnimate 8s ease-in-out infinite;
+  --animate-shoeFadeIn: shoeFadeIn 2s ease-in-out;
+
+  --shadow-bg: 0 0 20px rgba(0,0,0,0.5);
+
+  @keyframes shoeAnimate{
+    0%{
+      trannsform: translateY(0) rotate(0deg);
+    }
+
+    50%{
+      transform: translateY(-12px) rotate(10deg);
+    }
+
+    100%{
+      trannsform: translateY(0) rotate(0deg);
+    }
+  }
+
+  @keyframes shoeFadeIn{
+    0%{
+      opacity: 0;
+    }
+
+    100%{
+      opacity: 1;
+    }
+  }
+}
+
+/* Creating a flex utility class for centering items*/
+@layer utilities{
+  .flex-center{
+    @apply flex justify-center items-center 
+  }
+}
+
+/* Animate shoe */
+

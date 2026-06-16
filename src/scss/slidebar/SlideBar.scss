@@ -1,0 +1,51 @@
+@use './Animation' as *;
+
+.logoSlide{
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+  white-space: nowrap;
+
+  &__block{
+    display: inline-block;
+  }
+
+  &:after,
+  &::before{
+    content: '';
+    position: absolute;
+    height: 100%;
+    width: 10rem;
+    z-index: 5;
+  }
+
+  &::before{
+    top: 0;
+    left: 0;
+  }
+
+  &::after{
+    top: 0;
+    right: 0;
+  }
+
+
+  &__div{
+    display: flex;
+    align-items: center;
+    gap: 6rem;
+    width: max-content;
+    animation: SlideLogos 60s linear infinite;
+  }
+  
+
+  &__logo{
+    display: inline-block;
+    height: 5rem;
+    width: 5rem;
+
+    &:last-child{
+      margin-right: 6rem;
+    }
+  }
+}
