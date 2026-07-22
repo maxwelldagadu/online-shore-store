@@ -20,3 +20,9 @@ proceeding to purchase. A cart item could also be deleted should a customer
 make a wrongful selection.
 
 ![cart-view](./public/deployment-photos/cart-view.PNG)
+
+
+### Link to the Shoe Store
+Link: https://online-shoe-store-ruddy.vercel.app/
+
+Made with ❤
