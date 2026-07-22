@@ -17,6 +17,6 @@ in min UI, with product description and prize.
 The cart slides in from right upon clicking the cart Icon.
 Inside the cart, customers could edit the shoe size and quantity before
 proceeding to purchase. A cart item could also be deleted should a customer
-made a wrongful selection.
+make a wrongful selection.
 
 ![cart-view](./public/deployment-photos/cart-view.PNG)
