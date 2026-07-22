@@ -1,18 +1,22 @@
-# React + Vite
+# Online Shoe Store
+This is an online shoe store I built entirely in React js.
+It has unique features of modern web development. Logo slider,
+unique product animations, themes, dynamic product rendering
+etc.It is also mobile responsive and fits all screen sizes.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![hime-view](/public/deployment-photos/home-view.PNG)
 
-Currently, two official plugins are available:
+## Products
+This section has all the available in shoes that a customer could buy.
+A customer could click on any of those and that exact shoe product will be rendered
+in min UI, with product description and prize.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![product-view](/public/deployment-photos/product-view.PNG)
 
-## React Compiler
+## Cart
+The cart slides in from right upon clicking the cart Icon.
+Inside the cart, customers could edit the shoe size and quantity before
+proceeding to purchase. A cart item could also be deleted should a customer
+made a wrongful selection.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![cart-view](./public/deployment-photos/cart-view.PNG)
